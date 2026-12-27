@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Cabeleireiros | Talatona</title>
+<meta name="description" content="Cabeleireiro no Condomínio Mirantes de Talatona, Luanda. Marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#e6d1c9;--areia:#a58d7b;--cafe:#2e2421;--marmore:#f7f4f1;--folha:#48593f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Mulish,system-ui,sans-serif;background:var(--marmore);color:var(--cafe);line-height:1.7}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1}
+h1{font-size:clamp(3.4rem,9vw,7.5rem);letter-spacing:-.02em}
+h2{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:1.5rem}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:3px solid var(--folha);outline-offset:3px}
+.wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto}
+header{position:sticky;top:0;z-index:5;background:#f7f4f1ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--rosa)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:64px}
+.marca{font:600 1.5rem 'Cormorant Garamond',serif;text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;min-height:640px;background:var(--rosa)}
+.texto{align-self:center;padding:4rem clamp(1.25rem,6vw,6rem)}
+.texto p{margin:1.5rem 0 2rem;max-width:38ch;font-size:1.15rem}
+.foto{position:relative;margin:2.5rem 2.5rem 2.5rem 0}
+.foto img{position:absolute;inset:0;border-radius:4px;box-shadow:-18px 18px 0 var(--areia)}
+.texto>*{animation:entra .9s ease both}
+.texto p{animation-delay:.15s}
+.texto .btn{animation-delay:.3s}
+@keyframes entra{from{opacity:0;translate:0 18px}}
+.btn{display:inline-block;background:var(--cafe);color:#fff;border:0;border-radius:99px;padding:.95rem 2rem;font:700 1rem Mulish,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--folha)}
+
+section{padding:5.5rem 0}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.lista{list-style:none}
+.lista li{display:flex;justify-content:space-between;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--areia)}
+.lista strong{font:600 1.7rem 'Cormorant Garamond',serif}
+.lista span{text-align:right;align-self:center}
+.marcar{background:var(--cafe);color:var(--marmore)}
+form{display:grid;gap:1.2rem}
+label{display:grid;gap:.2rem}
+input,select{width:100%;background:transparent;color:inherit;border:0;border-bottom:1px solid var(--areia);padding:.6rem 0;font:inherit;color-scheme:dark}
+option{background:var(--cafe)}
+.marcar .btn{background:var(--rosa);color:var(--cafe);justify-self:start}
+.fachada{aspect-ratio:4/3;border-radius:999px 999px 4px 4px;overflow:hidden;background:var(--rosa)}
+footer{background:var(--rosa);text-align:center;padding:3rem 1rem}
+footer p:first-child{font:600 2rem 'Cormorant Garamond',serif}
+
+@media(max-width:800px){
+  nav a:not(:last-child){display:none}
+  .hero,.duas{grid-template-columns:1fr}
+  .duas{gap:2.5rem}
+  .foto{min-height:460px;margin:0 1.25rem 2.5rem 2.5rem}
+  .texto{padding-block:3rem}
+  section{padding:3.5rem 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.texto>*{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="marca" href="#inicio">Pedro Cabeleireiros</a>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#local">Onde estamos</a>
+      <a href="#marcar">Marcar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <div class="texto">
+      <h1>O seu cabelo, em boas mãos</h1>
+      <p>Um espaço luminoso e tranquilo no Condomínio Mirantes de Talatona.</p>
+      <a class="btn" href="#marcar">Marcar atendimento</a>
+    </div>
+    <div class="foto">
+      <img src="/pedro1.jpg" alt="Interior do salão com cadeiras cor de areia, espelhos e plantas">
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap duas">
+      <h2>Escolha o seu momento</h2>
+      <ul class="lista">
+        <li><strong>Corte</strong><span>Feminino e masculino</span></li>
+        <li><strong>Coloração</strong><span>Cor e madeixas</span></li>
+        <li><strong>Tratamentos</strong><span>Hidratação e cuidado</span></li>
+        <li><strong>Penteados</strong><span>Dia a dia e ocasiões</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="marcar" id="marcar">
+    <div class="wrap duas">
+      <div>
+        <h2>Reserve a sua cadeira</h2>
+        <p>Envie o pedido pelo WhatsApp. A marcação fica confirmada depois da nossa resposta.</p>
+      </div>
+      <form id="form">
+        <label>Nome <input name="nome" required autocomplete="name"></label>
+        <label>Serviço
+          <select name="servico"><option>Corte</option><option>Coloração</option><option>Tratamento</option><option>Penteado</option></select>
+        </label>
+        <label>Dia <input type="date" name="dia" required></label>
+        <label>Hora <input type="time" name="hora" min="08:00" max="18:00" required></label>
+        <p id="erro" role="alert"></p>
+        <button class="btn">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="local">
+    <div class="wrap duas">
+      <div class="fachada">
+        <img src="/pedro2.jpg" alt="Exterior do salão Pedro Cabeleireiros" loading="lazy">
+      </div>
+      <div>
+        <h2>Visite-nos</h2>
+        <p>Condomínio Mirantes de Talatona, Luanda</p>
+        <p>Segunda a sábado: 08:00 – 18:00<br>Domingo: 09:30 – 15:30</p>
+        <p><a href="tel:+244937793129">+244 937 793 129</a></p>
+        <p style="margin-top:1.5rem"><a class="btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=-8.9111874,13.1965951">Ver no mapa</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Pedro Cabeleireiros</p>
+  <p>© <span id="ano"></span></p>
+</footer>
+
+<script>
+const form = document.getElementById('form');
+const erro = document.getElementById('erro');
+const zona = { timeZone: 'Africa/Luanda' };
+const hoje = new Date().toLocaleDateString('en-CA', zona);
+form.dia.min = hoje;
+document.getElementById('ano').textContent = hoje.slice(0, 4);
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const { nome, servico, dia, hora } = Object.fromEntries(new FormData(form));
+  const domingo = new Date(dia + 'T12:00').getDay() === 0;
+  const agora = new Date().toLocaleTimeString('pt-PT', { ...zona, hour: '2-digit', minute: '2-digit' });
+
+  if (domingo && (hora < '09:30' || hora > '15:30'))
+    return erro.textContent = 'Ao domingo atendemos das 09:30 às 15:30.';
+  if (dia === hoje && hora <= agora)
+    return erro.textContent = 'Essa hora já passou. Escolha uma hora mais tarde.';
+  erro.textContent = '';
+
+  const texto = `Olá! Sou ${nome} e quero marcar ${servico} no dia ${dia.split('-').reverse().join('/')} às ${hora}.`;
+  window.open(`https://wa.me/244937793129?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>

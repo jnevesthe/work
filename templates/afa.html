@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afsa Beauty Salon | Luanda</title>
+<meta name="description" content="Salão unissexo na Rua Presidente Marien Ngouabi, Luanda. Marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=Jost:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:#141414;background:#fff;line-height:1.6}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(2.8rem,7vw,5rem)}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:1.5rem}
+a{color:inherit}
+img{display:block;width:100%;object-fit:cover}
+:focus-visible{outline:3px solid #888;outline-offset:3px}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+header{background:#111;color:#fff;padding:1rem 0}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+header a{text-decoration:none;margin-right:1.2rem}
+.marca{font:1.4rem 'Bodoni Moda',serif}
+.hero{padding:4rem 0;background:repeating-linear-gradient(90deg,#fff 0 10px,#f1f1f1 10px 12px)}
+.hero p{margin:1.2rem 0 2rem;font-size:1.15rem;max-width:40ch}
+.btn{display:inline-block;background:#111;color:#fff;border:2px solid #111;padding:.8rem 1.6rem;font:600 1rem Jost,sans-serif;text-decoration:none;cursor:pointer}
+.arco{aspect-ratio:4/5;border-radius:999px 999px 0 0;border:10px solid #111}
+section{padding:4.5rem 0}
+.servicos{list-style:none}
+.servicos li{padding:1.1rem 0;border-bottom:1px solid #ccc}
+.servicos h3{font-size:1.4rem}
+.foto{aspect-ratio:3/2}
+.marcar{background:#111;color:#fff}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem}
+input,select{width:100%;padding:.8rem;border:0;font:inherit;background:#fff;color:#111}
+.marcar .btn{background:#fff;color:#111;border-color:#fff}
+.xadrez{height:48px;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/48px 48px}
+footer{text-align:center;padding:2rem 1rem}
+@media(max-width:760px){.duas{grid-template-columns:1fr}.hero{padding:2.5rem 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="marca">Afsa Beauty Salon</span>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#marcar">Marcação</a>
+      <a href="#local">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap duas">
+      <div>
+        <h1>Beleza para ela e para ele</h1>
+        <p>Um salão unissexo, calmo e cuidado, na Rua Presidente Marien Ngouabi.</p>
+        <a class="btn" href="#marcar">Marcar atendimento</a>
+      </div>
+      <img class="arco" src="/afsa1.jpg" alt="Sala do salão com espelhos em arco e cadeiras pretas">
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap duas">
+      <div>
+        <h2>Serviços</h2>
+        <ul class="servicos">
+          <li><h3>Cabelo</h3><p>Lavagem, tratamento e penteados.</p></li>
+          <li><h3>Corte</h3><p>Feminino e masculino.</p></li>
+          <li><h3>Unhas</h3><p>Manicure e pedicure.</p></li>
+        </ul>
+      </div>
+      <img class="foto" src="/afsa2.jpg" alt="Poltronas de pedicure e zona de lavagem" loading="lazy">
+    </div>
+  </section>
+
+  <section class="marcar" id="marcar">
+    <div class="wrap duas">
+      <div>
+        <h2>Marque pelo WhatsApp</h2>
+        <p>A marcação fica confirmada depois da nossa resposta.</p>
+      </div>
+      <form id="form">
+        <label>Nome <input name="nome" required></label>
+        <label>Serviço
+          <select name="servico"><option>Cabelo</option><option>Corte</option><option>Unhas</option></select>
+        </label>
+        <label>Dia <input type="date" name="dia" required></label>
+        <label>Hora <input type="time" name="hora" min="07:00" max="21:00" required></label>
+        <p id="erro" role="alert"></p>
+        <button class="btn">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="local">
+    <div class="wrap duas">
+      <div>
+        <h2>Horário</h2>
+        <p>Segunda a sábado: 07:00 – 21:00<br>Domingo: 09:00 – 21:00</p>
+      </div>
+      <div>
+        <h2>Onde estamos</h2>
+        <p>Rua Presidente Marien Ngouabi, Luanda<br>
+        <a href="tel:+244958786786">+244 958 786 786</a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=-8.8272261,13.2298275" target="_blank" rel="noopener">Ver no mapa</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="xadrez"></div>
+<footer>© <span id="ano"></span> Afsa Beauty Salon</footer>
+
+<script>
+const form = document.getElementById('form');
+const erro = document.getElementById('erro');
+const hoje = new Date().toLocaleDateString('en-CA', { timeZone: 'Africa/Luanda' });
+form.dia.min = hoje;
+document.getElementById('ano').textContent = hoje.slice(0, 4);
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const { nome, servico, dia, hora } = Object.fromEntries(new FormData(form));
+  if (new Date(dia + 'T12:00').getDay() === 0 && hora < '09:00')
+    return erro.textContent = 'Ao domingo abrimos às 09:00.';
+  const agora = new Date().toLocaleTimeString('pt-PT', { timeZone: 'Africa/Luanda', hour: '2-digit', minute: '2-digit' });
+  if (dia === hoje && hora <= agora)
+    return erro.textContent = 'Essa hora já passou. Escolha uma hora mais tarde.';
+  erro.textContent = '';
+  const texto = `Olá! Sou ${nome} e quero marcar ${servico} no dia ${dia.split('-').reverse().join('/')} às ${hora}.`;
+  window.open(`https://wa.me/244958786786?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>

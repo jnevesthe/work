@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Jeriel Space | Salão, Barbearia e Spa no Camama</title>
+<meta name="description" content="Salão de beleza, barbearia e spa junto à Rotunda do Camama, Luanda. Marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--mostarda:#dda833;--preto:#17151a;--parede:#e7e5e1;--branco:#fff;--texto:#4a464d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--texto);background:var(--branco);line-height:1.6}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;color:var(--preto);line-height:1.15}
+h1{font-size:clamp(2.4rem,6vw,4.4rem)}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:1.5rem}
+h3{font-size:1.4rem}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:5;background:var(--preto);color:var(--branco)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px}
+.marca{font-family:Marcellus,serif;font-size:1.3rem;text-decoration:none}
+nav{display:flex;gap:1.6rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--mostarda)}
+#menu{display:none;background:none;border:1px solid #fff6;color:inherit;font:inherit;padding:.4rem .9rem;border-radius:6px}
+
+.hero{background:var(--parede) radial-gradient(#d3cfc6 2px,transparent 3px) 0 0/28px 28px;padding:4rem 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero p{margin:1.2rem 0 2rem;max-width:44ch;font-size:1.15rem}
+.btn{display:inline-block;background:var(--mostarda);color:var(--preto);border:2px solid var(--mostarda);padding:.8rem 1.5rem;border-radius:6px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;border-color:var(--preto);margin-left:.5rem}
+.espelho{width:100%;max-width:420px;justify-self:center;padding:28px;border-radius:10px;
+  background:radial-gradient(circle,#fff 0 5px,#ffe9a8 7px,transparent 12px) 0 0/28px 28px round,var(--mostarda);
+  box-shadow:0 25px 50px #0003}
+.espelho img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+section{padding:4.5rem 0}
+.servicos{display:grid;grid-template-columns:repeat(2,1fr);column-gap:3rem}
+.servicos article{padding:1.5rem 0;border-top:2px solid var(--preto)}
+.servicos p{margin-top:.4rem}
+
+.marcar{background:var(--mostarda);color:var(--preto)}
+.marcar .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:600}
+input,select{width:100%;padding:.8rem;border:0;border-radius:6px;font:inherit;background:var(--branco);color:var(--preto)}
+form .btn{background:var(--preto);border-color:var(--preto);color:var(--branco)}
+
+.visita .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+table{width:100%;border-collapse:collapse}
+td{padding:.55rem .6rem;border-bottom:1px solid var(--parede)}
+td+td{text-align:right}
+tr.hoje{background:var(--preto);color:var(--branco)}
+.visita .btn{margin-top:1.5rem}
+
+footer{background:var(--preto);color:var(--branco);text-align:center;padding:2.5rem 1rem}
+footer p:first-child{font-family:Marcellus,serif;font-size:1.6rem;color:var(--mostarda)}
+
+@media(max-width:760px){
+  .hero{padding:2.5rem 0}
+  .hero .wrap,.marcar .wrap,.visita .wrap,.servicos{grid-template-columns:1fr}
+  .btn.alt{margin:.8rem 0 0}
+  #menu{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--preto);flex-direction:column;padding:1rem 1.25rem}
+  nav.aberto{display:flex}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#inicio">Great Jeriel Space</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#servicos">Serviços</a>
+      <a href="#marcar">Marcação</a>
+      <a href="#visita">Horário e local</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <h1>Cuide do seu visual no Camama</h1>
+        <p>Salão de beleza, barbearia e spa num só espaço, junto à Rotunda do Camama.</p>
+        <a class="btn" href="#marcar">Marcar atendimento</a>
+        <a class="btn alt" href="tel:+244947453722">Ligar agora</a>
+      </div>
+      <div class="espelho">
+        <img src="primeiro1.jpg" alt="Interior do salão Great Jeriel Space, com cadeiras e espelhos iluminados">
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <h2>O que fazemos</h2>
+      <div class="servicos">
+        <article><h3>Cabelo</h3><p>Lavagem, tratamento, secagem e penteados.</p></article>
+        <article><h3>Barbearia</h3><p>Corte masculino, barba e acabamentos.</p></article>
+        <article><h3>Unhas</h3><p>Manicure e pedicure.</p></article>
+        <article><h3>Spa</h3><p>Massagens e momentos de relaxamento.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="marcar" id="marcar">
+    <div class="wrap">
+      <div>
+        <h2>Marque pelo WhatsApp</h2>
+        <p>Preencha os dados e a mensagem fica pronta a enviar. A marcação só fica confirmada depois da nossa resposta.</p>
+      </div>
+      <form id="form">
+        <label>Nome <input name="nome" required autocomplete="name"></label>
+        <label>Serviço
+          <select name="servico">
+            <option>Cabelo</option><option>Barbearia</option><option>Unhas</option><option>Spa</option>
+          </select>
+        </label>
+        <label>Dia <input type="date" name="dia" required></label>
+        <label>Hora <input type="time" name="hora" min="09:00" max="19:00" required></label>
+        <p id="erro" role="alert"></p>
+        <button class="btn">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <div class="wrap">
+      <div>
+        <h2>Horário</h2>
+        <table>
+          <tr data-d="1"><td>Segunda</td><td>Fechado</td></tr>
+          <tr data-d="2"><td>Terça</td><td>09:00 – 19:00</td></tr>
+          <tr data-d="3"><td>Quarta</td><td>09:00 – 19:00</td></tr>
+          <tr data-d="4"><td>Quinta</td><td>09:00 – 19:00</td></tr>
+          <tr data-d="5"><td>Sexta</td><td>09:00 – 19:00</td></tr>
+          <tr data-d="6"><td>Sábado</td><td>09:00 – 19:00</td></tr>
+          <tr data-d="0"><td>Domingo</td><td>12:00 – 19:00</td></tr>
+        </table>
+      </div>
+      <div>
+        <h2>Onde estamos</h2>
+        <p>Depois do Alimenta Angola, Rotunda do Camama, Luanda.</p>
+        <p>Telefone: <a href="tel:+244947453722">+244 947 453 722</a></p>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=-8.9013283,13.257679">Ver no mapa</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Obrigado pela preferência</p>
+  <p>© <span id="ano"></span> Great Jeriel Space</p>
+</footer>
+
+<script>
+const menu = document.getElementById('menu');
+const nav = document.getElementById('nav');
+
+function abrirMenu(aberto) {
+  nav.classList.toggle('aberto', aberto);
+  menu.setAttribute('aria-expanded', aberto);
+}
+menu.addEventListener('click', () => abrirMenu(!nav.classList.contains('aberto')));
+nav.addEventListener('click', e => { if (e.target.tagName === 'A') abrirMenu(false); });
+
+// Data e hora de Luanda, independentemente do fuso do visitante
+const luanda = new Date(new Date().toLocaleString('en-US', { timeZone: 'Africa/Luanda' }));
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+document.querySelector(`tr[data-d="${luanda.getDay()}"]`).classList.add('hoje');
+document.getElementById('ano').textContent = luanda.getFullYear();
+
+const form = document.getElementById('form');
+const erro = document.getElementById('erro');
+form.dia.min = iso(luanda);
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const { nome, servico, dia, hora } = Object.fromEntries(new FormData(form));
+  const diaSemana = new Date(dia + 'T12:00').getDay();
+
+  if (diaSemana === 1) return erro.textContent = 'Estamos fechados à segunda. Escolha outro dia.';
+  if (diaSemana === 0 && hora < '12:00') return erro.textContent = 'Ao domingo abrimos às 12:00.';
+  if (dia === iso(luanda) && hora <= luanda.toTimeString().slice(0, 5))
+    return erro.textContent = 'Essa hora já passou. Escolha uma hora mais tarde.';
+  erro.textContent = '';
+
+  const data = dia.split('-').reverse().join('/');
+  const texto = `Olá! Sou ${nome} e quero marcar ${servico} no dia ${data} às ${hora}.`;
+  window.open(`https://wa.me/244947453722?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
